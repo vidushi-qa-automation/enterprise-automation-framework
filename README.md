@@ -55,6 +55,14 @@ npm run report
 - Keep test data synthetic and avoid secrets in source control.
 - Treat public demo services as examples; availability and behaviour can change.
 
+## CI verification
+
+The GitHub Actions workflow completed successfully on 26 December 2026 after the TodoMVC checkbox locator was made specific. The workflow completed dependency installation, browser installation, UI/API test execution and report upload.
+
+[View the successful GitHub Actions run](https://github.com/vidushi-qa-automation/enterprise-automation-framework/actions/runs/51919328993).
+
+This confirms the tests passed in the GitHub Actions environment. Local execution has not been independently verified here.
+
 ## Planned extensions
 
 1. Add environment configuration and typed test data.
@@ -62,7 +70,3 @@ npm run report
 3. Add authentication fixtures without committing credentials.
 4. Add CI report retention and richer diagnostics.
 5. Add accessibility checks and controlled test-data setup/cleanup.
-
-## Current status
-
-The starter structure and example tests are committed. The workflow has not yet been executed in this session. Run the commands above and review the CI result before describing the tests as passing.
