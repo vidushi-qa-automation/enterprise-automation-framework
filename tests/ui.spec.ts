@@ -19,7 +19,7 @@ test.describe('TodoMVC demo - core user journeys', () => {
     await input.fill('Review API response');
     await input.press('Enter');
 
-    await page.getByRole('checkbox').check();
+    await page.getByRole('checkbox', { name: 'Toggle Todo' }).check();
     await expect(page.locator('.todo-list li')).toHaveClass(/completed/);
   });
 });
